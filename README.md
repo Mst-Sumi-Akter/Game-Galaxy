@@ -6,13 +6,13 @@ Live demo:https://beamish-gecko-f98861.netlify.app/
 GameHub is an online library to discover and support indie game developers. Browse, read details, and install games.
 
 ## Key Features
- Responsive single-page React app
- Firebase Authentication (email/password + Google)
- Protected Game Details & Profile pages
- Newsletter subscription form
- Framer Motion animations
- Environment variables for Firebase config
- Deployed on Netlify (or Firebase Hosting)
+1. Responsive single-page React app
+2. Firebase Authentication (email/password + Google)
+3. Protected Game Details & Profile pages
+4. Newsletter subscription form
+5. Framer Motion animations
+6. Environment variables for Firebase config
+7. Deployed on Netlify (or Firebase Hosting)
 
 ## JSON Data
 Sample games in `src/data/games.json`.
