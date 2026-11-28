@@ -1,6 +1,6 @@
 # GameGalaxy - A Game Library
 
-Live Demo : https://beamish-gecko-f98861.netlify.app/
+### Live Demo : https://beamish-gecko-f98861.netlify.app/
 
 ## Purpose
 GameHub is an online library to discover and support indie game developers. Browse, read details, and install games.
