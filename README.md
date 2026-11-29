@@ -32,3 +32,4 @@ Sample games in `src/data/games.json`.
 4. `npm run dev` (or `start`)
 5. Deploy to Netlify and add domain to Firebase auth
 
+-----------
