@@ -18,12 +18,12 @@ GameHub is an online library to discover and support indie game developers. Brow
 Sample games in `src/data/games.json`.
 
 ## Used npm packages
- react-router-dom
- firebase
- framer-motion
- react-slick
- react-helmet-async
- tailwindcss 
+ 1. react-router-dom
+ 2. firebase
+ 3. framer-motion
+ 4. react-slick
+ 5. react-helmet-async
+ 6. tailwindcss 
 
 ## Setup
 1. `git clone ...`
