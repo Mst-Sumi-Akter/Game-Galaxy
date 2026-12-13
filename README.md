@@ -1,4 +1,4 @@
-# GameGalaxy - A Game Library
+## GameGalaxy - A Game Library
 
 ### Live Demo : https://beamish-gecko-f98861.netlify.app/
 
